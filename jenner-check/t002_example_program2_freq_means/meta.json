@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_example_program2_freq_means",
+  "source_file": "source/example-program-2.sas",
+  "source_blob_sha": "2586a21fea13c8a9d079b6480e63f9107232124d",
+  "source_commit": "aa4d1ea78aa65083f562d87a741508472384d554",
+  "notes": "Original continues from example-program.sas's mw2 dataset (sort, PROC FORMAT for state/inmetro, PROC FREQ crosstab with chisq, PROC MEANS by state). Since the runner only uploads SAS source text (no cross-bundle dataset persistence), mw2 is rebuilt here from the same 30-row inline sample used in t001, then the sort/format/FREQ/MEANS statements run unmodified. The two trailing PROC SGPLOT density calls were dropped (graphics output isn't useful in a pinned text snapshot); everything else is verbatim."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T17:46:25Z",
+  "_captured_run_id": "r_ded3e1286d024f8babdb56447b6c015f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote midwest (30 rows, 28 columns).",
+    "NOTE: Wrote mw2 (30 rows, 9 columns).",
+    "NOTE: PROC PRINT completed: 30 observations printed, 9 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
