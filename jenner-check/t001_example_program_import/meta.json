@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_example_program_import",
+  "source_file": "source/example-program.sas",
+  "source_blob_sha": "b0c07f03261869e5dce61d472dc23f50e664f716",
+  "source_commit": "aa4d1ea78aa65083f562d87a741508472384d554",
+  "notes": "Original PROC IMPORTs data/midwest.csv fetched over HTTPS via a filename url statement, then keeps 9 columns into mw2. Runner uploads only SAS source text, so the CSV fetch is replaced with an inline DATALINES sample (30 of 437 rows, all 5 states) using the same 28-column layout as data/midwest.csv; the DATA mw2 KEEP step is unchanged, plus an added PROC PRINT so the run has visible output."
+}

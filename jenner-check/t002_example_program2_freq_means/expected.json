@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T17:46:25Z",
+  "_captured_run_id": "r_0cc5f473325d4ecd9e3ee6888ebf931e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mw2 (30 rows, 9 columns).",
+    "NOTE: Wrote mw2_sorted (30 rows, 9 columns).",
+    "NOTE: FORMAT $state defined (5 ranges).",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
